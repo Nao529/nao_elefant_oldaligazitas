@@ -1,0 +1,71 @@
+
+body {
+	font-family: Verdana, Arial, serif;
+	font-size: 10pt;
+	color: #272f32;
+	max-width: 450pt;
+	background-image: url("hatterem3.jpg");
+	background-color: #272f32;
+	margin: auto;
+	padding: 10px;
+}
+#fotarolo {
+	background-color: aliceblue;
+	padding: 10px;
+}
+.kistarolo {
+	margin-top: 20px;
+}
+img {
+	width: 40%;
+	padding: 2px;
+	border: 1pt solid gray;
+}
+h1 {
+	font-size: 20px;
+	font-family: "Showcard Gothic", Arial, serif;
+	letter-spacing: 5px;
+	text-transform: uppercase;
+	border-bottom: 1pt solid gray;
+}
+h2 {
+	font-family: "Showcard Gothic", Arial, serif;
+}
+p {
+	text-align: justify;
+}
+#jobb {
+	float:right;
+	margin-left: 10pt;
+}
+.bal {
+	float:left;
+	margin-right: 10pt;
+}
+.torles {
+	clear: both;
+}
+
+/* update */
+nav {
+	background-color: #545b5e;
+	margin: 10px 0;
+}
+nav ul {
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+}
+nav li {
+	padding: 10px;
+}
+nav a {
+	text-decoration: none;
+	color: white;
+	padding: 5px 10px;
+	border-radius: 5px;
+}
+nav a:hover {
+	background-color: gray;
+}
